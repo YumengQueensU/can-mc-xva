@@ -1,0 +1,5 @@
+margin_frequency: daily
+min_transfer: 0.0
+netting: true
+recovery: 0.4
+threshold: 0.0
